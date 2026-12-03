@@ -1,0 +1,16 @@
+Emails: 3000
+Spam: 1121 (37.4%)  Ham: 1879
+Missing values in model inputs: 0
+Emails containing HTML: 27.5%
+
+Mean of structure features by class:
+                     ham       spam
+n_exclaim          0.561      1.759
+n_dollar           0.245      0.764
+upper_ratio        0.048      0.063
+digit_ratio        0.007      0.014
+n_urls             0.554      0.558
+has_html           0.209      0.386
+subject_len       26.079     32.015
+body_len         332.697    330.320
+is_free_mail       0.473      0.435

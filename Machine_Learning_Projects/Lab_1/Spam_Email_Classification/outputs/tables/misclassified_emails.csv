@@ -1,0 +1,34 @@
+email_id,sender,subject,label_name,Predicted,Spam_score
+45,cash54@promo-promo.online,Are you coming to the reunion?,spam,ham,0.38
+92,minh7917@hotmail.com,Your invoice is attached,spam,ham,0.04
+157,best24@alert-offer.info,Assignment deadline extended,spam,ham,0.46
+467,secure79@win-offer.click,Two-factor authentication enabled,spam,ham,0.03
+566,safe88@best-prime.biz,Photos from the trip,spam,ham,0.48
+607,kevin9018@gmail.com,"Guaranteed returns, join our trading group",spam,ham,0.47
+800,tom645@yahoo.com,Your password was changed,spam,ham,0.21
+836,safe16@fast-safe.info,YOUR PASSWORD WAS CHANGED!!!,spam,ham,0.31
+876,sarah4794@hotmail.com,THIS WEEK'S NEWSLETTER!!!,spam,ham,0.23
+952,lucy4371@outlook.com,Thanks for your help,spam,ham,0.45
+985,alert77@secure-win.biz,Delivery scheduled for Thursday,spam,ham,0.1
+999,lucy8577@yahoo.com,Re: project timeline,spam,ham,0.0
+1033,nga.peter@outlook.com,Confirm your password within 24 hours,ham,spam,0.59
+1110,linh@globex.com,Re: Earn money online in your spare time,ham,spam,0.64
+1242,lucy.tom@hotmail.com,Exclusive crypto investment opportunity,ham,spam,0.68
+1308,david@globex.com,Lab session reschedule,spam,ham,0.03
+1316,offer24@prime-reward.online,Weekend sale: 70% off selected items,spam,ham,0.07
+1561,nga@contoso.com,Seminar announcement,spam,ham,0.46
+1717,hoa6400@gmail.com,Rolex watches 90% off,spam,ham,0.41
+1719,john3499@gmail.com,Happy birthday!,spam,ham,0.3
+1872,linh@contoso.com,Re: Your discreet pharmacy discount is ready,ham,spam,0.52
+2069,sarah@stark.com,Security alert: unusual sign-in detected,ham,spam,0.57
+2315,anna@northwind.com,Q2 BUDGET REVIEW!!!,spam,ham,0.46
+2484,promo74@win-win.info,DINNER ON SATURDAY?!!!,spam,ham,0.43
+2487,david4234@gmail.com,Fwd: Your monthly digest,spam,ham,0.16
+2570,daniel3020@yahoo.com,Booking confirmation,spam,ham,0.02
+2592,nga@umbrella.com,Urgent hiring: no experience needed,ham,spam,0.52
+2634,linh1537@hotmail.com,"Exclusive clearance, everything must go",spam,ham,0.46
+2654,peter@hooli.com,"Fwd: Guaranteed returns, join our trading group",ham,spam,0.52
+2692,mai@acme.com,Reading list for next week,spam,ham,0.48
+2875,david8645@gmail.com,Reading list for next week,spam,ham,0.19
+2889,kevin6384@yahoo.com,Lab session reschedule,spam,ham,0.03
+2900,daniel@contoso.com,Two-factor authentication enabled,spam,ham,0.02

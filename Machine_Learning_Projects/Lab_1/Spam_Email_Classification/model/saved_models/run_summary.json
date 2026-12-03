@@ -1,0 +1,65 @@
+{
+  "rows": 3000,
+  "train_rows": 2400,
+  "test_rows": 600,
+  "main_model": "Random Forest",
+  "libraries": "numpy only (matplotlib for charts)",
+  "selection_rule": "highest 5-fold cross-validated F1 on the training set",
+  "metrics": [
+    {
+      "Algorithm": "Logistic Regression",
+      "Best_params": "{\"C\": 10}",
+      "CV_F1_train": 0.9124765815897306,
+      "Accuracy": 0.94,
+      "Precision": 0.9845360824742269,
+      "Recall": 0.8526785714285714,
+      "F1": 0.9138755980861245,
+      "ROC_AUC": 0.9684531724924011,
+      "Seconds": 11.129082202911377
+    },
+    {
+      "Algorithm": "SVM (linear)",
+      "Best_params": "{\"C\": 0.5}",
+      "CV_F1_train": 0.9132303108772224,
+      "Accuracy": 0.9483333333333334,
+      "Precision": 0.9898477157360406,
+      "Recall": 0.8705357142857143,
+      "F1": 0.9263657957244656,
+      "ROC_AUC": 0.9689518427051671,
+      "Seconds": 22.957648277282715
+    },
+    {
+      "Algorithm": "Naive Bayes",
+      "Best_params": "{\"alpha\": 0.01}",
+      "CV_F1_train": 0.8931231288967844,
+      "Accuracy": 0.9266666666666666,
+      "Precision": 0.9205607476635514,
+      "Recall": 0.8794642857142857,
+      "F1": 0.8995433789954338,
+      "ROC_AUC": 0.9637870440729484,
+      "Seconds": 1.0028059482574463
+    },
+    {
+      "Algorithm": "Random Forest",
+      "Best_params": "{\"n_estimators\": 100, \"max_depth\": null}",
+      "CV_F1_train": 0.9273006341507226,
+      "Accuracy": 0.945,
+      "Precision": 0.9658536585365853,
+      "Recall": 0.8839285714285714,
+      "F1": 0.9230769230769231,
+      "ROC_AUC": 0.9704359802431612,
+      "Seconds": 31.147987127304077
+    },
+    {
+      "Algorithm": "Gradient Boosting",
+      "Best_params": "{\"n_estimators\": 150, \"learning_rate\": 0.2}",
+      "CV_F1_train": 0.9021469945808722,
+      "Accuracy": 0.935,
+      "Precision": 0.9946524064171123,
+      "Recall": 0.8303571428571429,
+      "F1": 0.905109489051095,
+      "ROC_AUC": 0.9609196903495442,
+      "Seconds": 17.772260189056396
+    }
+  ]
+}

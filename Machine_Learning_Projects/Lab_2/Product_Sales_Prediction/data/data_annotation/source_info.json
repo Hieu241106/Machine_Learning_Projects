@@ -1,0 +1,14 @@
+{
+  "source_file": "data/raw_data/clean_data.csv",
+  "required_columns": [
+    "InvoiceNo",
+    "StockCode",
+    "Description",
+    "Quantity",
+    "InvoiceDate",
+    "UnitPrice",
+    "CustomerID",
+    "Country"
+  ],
+  "status": "validated"
+}

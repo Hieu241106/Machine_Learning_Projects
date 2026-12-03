@@ -1,0 +1,71 @@
+{
+  "rows": 200,
+  "features": [
+    "Age",
+    "Annual Income (k$)",
+    "Spending Score (1-100)"
+  ],
+  "selected_k": 6,
+  "best_k_silhouette": 0.42841677628925934,
+  "pca_explained_variance_ratio": [
+    0.44266167208245044,
+    0.3330837846152244
+  ],
+  "main_model": "NumPy KMeans",
+  "metrics": [
+    {
+      "Algorithm": "KMeans",
+      "Clusters_excluding_noise": 6,
+      "Noise_points": 0,
+      "Silhouette": 0.42841677628925934,
+      "Davies_Bouldin": 0.8253539040983219,
+      "Calinski_Harabasz": 135.10210365783414
+    },
+    {
+      "Algorithm": "KMedoids",
+      "Clusters_excluding_noise": 6,
+      "Noise_points": 0,
+      "Silhouette": 0.2646630628379344,
+      "Davies_Bouldin": 1.218134068358787,
+      "Calinski_Harabasz": 87.17490477269685
+    },
+    {
+      "Algorithm": "Hierarchical",
+      "Clusters_excluding_noise": 6,
+      "Noise_points": 0,
+      "Silhouette": 0.3895730860154323,
+      "Davies_Bouldin": 0.8646021346720328,
+      "Calinski_Harabasz": 102.03702529233979
+    },
+    {
+      "Algorithm": "DBSCAN",
+      "Clusters_excluding_noise": 4,
+      "Noise_points": 39,
+      "Silhouette": 0.23360326200523668,
+      "Davies_Bouldin": 0.9696918093332791,
+      "Calinski_Harabasz": 37.09127554793252
+    },
+    {
+      "Algorithm": "OPTICS",
+      "Clusters_excluding_noise": 1,
+      "Noise_points": 6,
+      "Silhouette": NaN,
+      "Davies_Bouldin": NaN,
+      "Calinski_Harabasz": NaN
+    },
+    {
+      "Algorithm": "GMM",
+      "Clusters_excluding_noise": 6,
+      "Noise_points": 0,
+      "Silhouette": 0.34419170722064335,
+      "Davies_Bouldin": 1.788993743152514,
+      "Calinski_Harabasz": 79.28462200476245
+    }
+  ],
+  "libraries": [
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "Pillow"
+  ]
+}

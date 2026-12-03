@@ -1,0 +1,601 @@
+email_id,sender,subject,label_name,Predicted,Spam_score
+2,lucy.lucy@hotmail.com,Re: Booking confirmation,ham,ham,0.01
+5,tom@initech.com,Feedback on your draft,ham,ham,0.03
+11,david@secure-deal.click,Fwd: Delivery scheduled for Tuesday,ham,ham,0.3
+16,john7638@outlook.com,"Congratulations, you have won $50,000",spam,spam,0.87
+25,lucy@initech.com,Happy birthday!,ham,ham,0.12
+26,lucy.nga@outlook.com,Make passive income from home,ham,ham,0.45
+30,tom@stark.com,Updated slides for tomorrow,ham,ham,0.04
+33,nga@deal-alert.online,Eliminate your debt fast,ham,ham,0.36
+36,john.sarah@yahoo.com,Weekend sale: 10% off selected items,ham,ham,0.01
+40,tom@stark.com,TWO-FACTOR AUTHENTICATION ENABLED,spam,spam,0.52
+41,safe74@promo-offer.xyz,Dinner on Saturday?,spam,spam,0.91
+43,david@globex.com,Two-factor authentication enabled,ham,ham,0.02
+45,cash54@promo-promo.online,Are you coming to the reunion?,spam,ham,0.38
+51,daniel@initech.com,Security tips from our team,ham,ham,0.02
+59,kevin.nga@hotmail.com,Feedback on your draft,ham,ham,0.11
+60,kevin5426@hotmail.com,You are our lucky winner,spam,spam,0.91
+64,anna.tom@gmail.com,Reading list for next week,ham,ham,0.08
+65,nga@initech.com,Updated slides for tomorrow,ham,ham,0.01
+68,tom@fast-reward.top,Receipt for your purchase,ham,ham,0.01
+77,tom2238@gmail.com,Your password was changed,spam,spam,0.92
+78,linh8786@gmail.com,"Pre-approved loan, no credit check",spam,spam,0.98
+80,peter@acme.com,Photos from the trip,ham,ham,0.01
+87,cash60@reward-prime.biz,NEW SIGN-IN TO YOUR ACCOUNT!!!,spam,spam,0.82
+92,minh7917@hotmail.com,Your invoice is attached,spam,ham,0.04
+99,john.tom@gmail.com,Your monthly digest,ham,ham,0.05
+105,john.hoa@yahoo.com,Your password was changed,ham,ham,0.05
+111,peter@initech.com,DINNER ON SATURDAY?,ham,ham,0.12
+115,peter@initech.com,Fwd: YOUR ORDER HAS SHIPPED,ham,ham,0.32
+116,peter.tom@gmail.com,Receipt for your purchase,ham,ham,0.04
+117,david@vandelay.com,Confirm your password within 24 hours,spam,spam,0.86
+124,peter.david@yahoo.com,Delivery scheduled for Wednesday,ham,ham,0.1
+148,minh.kevin@yahoo.com,Feedback on your draft,ham,ham,0.0
+152,david@globex.com,"Exclusive clearance, everything must go",spam,spam,0.92
+155,hoa.daniel@hotmail.com,Re: project timeline,ham,ham,0.06
+157,best24@alert-offer.info,Assignment deadline extended,spam,ham,0.46
+162,emma.sarah@outlook.com,Re: project timeline,ham,ham,0.03
+169,mai.linh@yahoo.com,Booking confirmation,ham,ham,0.02
+177,john.john@hotmail.com,Dinner on Saturday?,ham,ham,0.33
+179,emma@stark.com,"Pre-approved loan, no credit check",spam,spam,0.91
+184,fast19@safe-best.click,HOT STOCK TIP: 500% GAINS EXPECTED,spam,spam,0.74
+187,hoa.david@yahoo.com,Two-factor authentication enabled,ham,ham,0.09
+191,john.hoa@yahoo.com,Are you coming to the reunion?,ham,ham,0.05
+199,anna.sarah@yahoo.com,Seminar announcement!!!,ham,ham,0.07
+202,daniel5199@gmail.com,"PRE-APPROVED LOAN, NO CREDIT CHECK!!!",spam,spam,0.98
+208,lucy@contoso.com,New arrivals just for you,ham,ham,0.02
+210,win44@prime-offer.online,Weekend sale: 30% off selected items,spam,spam,0.62
+212,david8542@yahoo.com,"Congratulations, you have won $2,500",spam,spam,0.92
+214,anna@contoso.com,Claim your prize now,spam,spam,0.84
+219,hoa@acme.com,Fwd: New sign-in to your account,ham,ham,0.19
+222,hoa.nga@hotmail.com,Your monthly digest,ham,ham,0.05
+227,lucy@alert-offer.xyz,Free shipping on orders over $50,ham,ham,0.11
+229,minh@vandelay.com,MAKE PASSIVE INCOME FROM HOME!!!,ham,ham,0.39
+230,prime65@win-prime.info,Confirm your password within 24 hours,spam,spam,0.93
+238,best48@safe-prime.biz,"Work from home and earn $2,500 weekly",spam,spam,0.87
+240,david5903@yahoo.com,FINAL NOTICE: UNCLAIMED LOTTERY WINNINGS,spam,spam,0.76
+258,sarah.emma@hotmail.com,New sign-in to your account,ham,ham,0.02
+261,kevin@northwind.com,Booking confirmation,ham,ham,0.1
+263,nga@stark.com,Your monthly statement is ready,ham,ham,0.03
+266,nga.kevin@hotmail.com,New sign-in to your account,ham,ham,0.03
+267,emma.lucy@outlook.com,Your invoice is attached,ham,ham,0.15
+269,promo71@fast-reward.info,Make passive income from home,spam,spam,0.93
+273,linh.kevin@gmail.com,Your invoice is attached,ham,ham,0.0
+278,minh.daniel@outlook.com,Q2 budget review,ham,ham,0.02
+301,secure20@promo-alert.info,Double your bitcoin in 7 days,spam,spam,0.84
+317,linh.nga@outlook.com,Re: ASSIGNMENT DEADLINE EXTENDED,ham,ham,0.22
+318,anna296@gmail.com,"Pre-approved loan, no credit check",spam,spam,0.99
+326,john.kevin@outlook.com,Assignment deadline extended,ham,ham,0.03
+327,daniel.hoa@outlook.com,Meeting agenda for Saturday,ham,ham,0.06
+329,tom1704@yahoo.com,"PRE-APPROVED LOAN, NO CREDIT CHECK",spam,spam,0.97
+331,mai6681@hotmail.com,Designer handbags at unbelievable prices,spam,spam,0.92
+336,linh@fast-cash.online,Booking confirmation,ham,ham,0.0
+341,safe34@fast-win.click,Be your own boss today,spam,spam,0.95
+344,mai.david@yahoo.com,RECEIPT FOR YOUR PURCHASE!!!,ham,ham,0.09
+345,david@northwind.com,"Guaranteed returns, join our trading group",spam,spam,0.7
+348,kevin@hooli.com,Order pills online - no doctor needed,spam,spam,0.76
+349,minh@northwind.com,Lab session reschedule,ham,ham,0.05
+362,fast59@cash-safe.xyz,Limited time: premium tablets at lowest price,spam,spam,0.79
+363,emma.linh@hotmail.com,Reading list for next week,ham,ham,0.11
+365,win3@reward-win.info,Make passive income from home!!!,spam,spam,0.53
+367,prime69@deal-promo.biz,Your password was changed,spam,spam,0.85
+368,anna6087@hotmail.com,Confirm your password within 24 hours,spam,spam,0.68
+370,anna.minh@gmail.com,Fwd: Receipt for your purchase,ham,ham,0.01
+373,peter@contoso.com,Fwd: Reading list for next week,ham,ham,0.12
+375,tom@stark.com,SAVE 80% ON PHARMACY ORDERS TODAY!!!,spam,spam,0.97
+379,lucy@umbrella.com,Re: Your monthly statement is ready,ham,ham,0.16
+382,kevin.hoa@hotmail.com,Booking confirmation,ham,ham,0.07
+393,lucy@best-fast.click,This week's newsletter,ham,ham,0.04
+395,kevin@contoso.com,Fwd: Re: project timeline,ham,ham,0.06
+397,daniel@promo-fast.xyz,Re: Two-factor authentication enabled,ham,ham,0.05
+406,peter.minh@outlook.com,Seminar announcement,ham,ham,0.03
+411,kevin5684@hotmail.com,YOUR EMAIL WAS SELECTED IN THE INTERNATIONAL DRAW,spam,spam,0.93
+412,peter.mai@hotmail.com,Fwd: Your password was changed,ham,ham,0.04
+414,prime63@prime-win.info,Your account has been suspended,spam,spam,0.96
+417,linh3415@outlook.com,Hot stock tip: 500% gains expected,spam,spam,0.84
+437,daniel.mai@yahoo.com,Thanks for your help,ham,ham,0.17
+440,linh.minh@hotmail.com,Security tips from our team,ham,ham,0.04
+447,nga@initech.com,Your monthly statement is ready,ham,ham,0.02
+448,lucy.hoa@outlook.com,Happy birthday!,ham,ham,0.04
+450,minh@umbrella.com,Are you coming to the reunion?,ham,ham,0.05
+452,kevin@globex.com,Seminar announcement,ham,ham,0.03
+458,lucy@northwind.com,WEEKEND SALE: 10% OFF SELECTED ITEMS,ham,ham,0.3
+467,secure79@win-offer.click,Two-factor authentication enabled,spam,ham,0.03
+469,best67@reward-offer.online,CONFIRM YOUR PASSWORD WITHIN 24 HOURS,spam,spam,0.95
+474,peter@safe-secure.online,Your password was changed,ham,ham,0.03
+475,linh4372@outlook.com,Feedback on your draft,spam,spam,0.89
+480,lucy@acme.com,Receipt for your purchase,ham,ham,0.01
+483,kevin4512@yahoo.com,"PART-TIME JOB OFFER, IMMEDIATE START",spam,spam,0.85
+487,john.nga@hotmail.com,Q2 budget review,ham,ham,0.0
+497,nga@acme.com,Updated slides for tomorrow,ham,ham,0.05
+500,secure85@prime-secure.xyz,Confirm your password within 24 hours,spam,spam,0.92
+508,anna.kevin@yahoo.com,Your order has shipped,ham,ham,0.01
+537,mai.sarah@yahoo.com,Reading list for next week,ham,ham,0.02
+541,anna@acme.com,Fwd: Your order has shipped,ham,ham,0.02
+543,lucy@acme.com,"GUARANTEED RETURNS, JOIN OUR TRADING GROUP",spam,spam,0.92
+545,daniel.nga@hotmail.com,Updated slides for tomorrow,ham,ham,0.03
+547,hoa@cash-best.xyz,Your password was changed,ham,ham,0.01
+549,hoa.mai@gmail.com,Free shipping on orders over $50,ham,ham,0.01
+558,mai3159@gmail.com,Order pills online - no doctor needed,spam,spam,0.93
+562,hoa.emma@yahoo.com,Your monthly statement is ready,ham,ham,0.03
+564,anna.sarah@outlook.com,Re: Weekend sale: 50% off selected items,ham,ham,0.26
+566,safe88@best-prime.biz,Photos from the trip,spam,ham,0.48
+573,minh@hooli.com,Updated slides for tomorrow!!!,ham,ham,0.08
+579,sarah8720@gmail.com,Eliminate your debt fast,spam,spam,0.99
+580,hoa2632@gmail.com,"Exclusive clearance, everything must go",spam,spam,1.0
+583,anna@umbrella.com,Q4 budget review,ham,ham,0.14
+588,john@offer-alert.online,Fwd: Lab session reschedule,ham,ham,0.03
+595,linh.kevin@gmail.com,Be your own boss today,ham,ham,0.12
+599,lucy8151@outlook.com,Action required: verify your account,spam,spam,0.93
+600,daniel1411@hotmail.com,"Exclusive clearance, everything must go",spam,spam,0.9
+602,daniel@acme.com,Action required: verify your account,spam,spam,0.92
+607,kevin9018@gmail.com,"Guaranteed returns, join our trading group",spam,ham,0.47
+609,offer66@safe-safe.xyz,Lab session reschedule,spam,spam,0.61
+611,tom.linh@hotmail.com,Feedback on your draft,ham,ham,0.02
+613,sarah.sarah@yahoo.com,Seminar announcement,ham,ham,0.15
+614,mai8669@hotmail.com,YOU ARE OUR LUCKY WINNER,spam,spam,0.95
+616,fast67@prime-win.biz,"PRE-APPROVED LOAN, NO CREDIT CHECK",spam,spam,0.97
+628,nga@contoso.com,Your monthly digest,ham,ham,0.02
+631,david.hoa@hotmail.com,Thanks for your help,ham,ham,0.07
+634,prime91@alert-best.click,Two-factor authentication enabled,spam,spam,0.8
+635,tom@vandelay.com,Free shipping on orders over $50,ham,ham,0.05
+640,tom5454@gmail.com,Thanks for your help!!!,spam,spam,0.75
+647,daniel6983@outlook.com,DOUBLE YOUR BITCOIN IN 7 DAYS!!!,spam,spam,0.96
+650,peter@northwind.com,Fwd: Seminar announcement,ham,ham,0.14
+655,safe48@safe-secure.click,Make passive income from home!!!,spam,spam,0.96
+664,anna@globex.com,Reading list for next week,ham,ham,0.03
+670,hoa@stark.com,"Get cash today up to $5,000",spam,spam,0.96
+672,john@vandelay.com,Reading list for next week,ham,ham,0.01
+681,emma@globex.com,Assignment deadline extended,ham,ham,0.02
+696,tom.emma@yahoo.com,LAB SESSION RESCHEDULE!!!,ham,ham,0.13
+697,mai@globex.com,Receipt for your purchase,ham,ham,0.07
+718,tom@acme.com,Free shipping on orders over $50,ham,ham,0.02
+722,lucy@northwind.com,Final notice: unclaimed lottery winnings,spam,spam,0.98
+739,hoa@globex.com,Amazing deal just for you,ham,ham,0.27
+753,minh@northwind.com,Re: Meeting agenda for Friday,ham,ham,0.04
+754,david@wayne.com,Thanks for your help,ham,ham,0.0
+755,david.nga@hotmail.com,This week's newsletter,ham,ham,0.2
+756,lucy6804@yahoo.com,"Work from home and earn $10,000 weekly!!!",spam,spam,0.85
+762,secure19@alert-cash.biz,Designer handbags at unbelievable prices,spam,spam,0.54
+768,linh@contoso.com,Delivery scheduled for Tuesday,ham,ham,0.09
+769,peter6169@hotmail.com,Claim your prize now,spam,spam,0.87
+777,best31@win-win.xyz,"Pre-approved loan, no credit check",spam,spam,0.98
+778,anna@hooli.com,New sign-in to your account,ham,ham,0.02
+786,kevin2271@hotmail.com,Are you coming to the reunion?,spam,spam,0.9
+789,kevin@northwind.com,Re: project timeline,ham,ham,0.02
+799,nga@hooli.com,YOUR MONTHLY DIGEST,spam,spam,0.86
+800,tom645@yahoo.com,Your password was changed,spam,ham,0.21
+808,linh@contoso.com,Thanks for your help,ham,ham,0.01
+810,daniel.minh@yahoo.com,Fwd: Happy birthday!,ham,ham,0.0
+825,offer3@fast-safe.biz,Action required: verify your account,spam,spam,0.77
+826,anna@umbrella.com,Meeting agenda for Monday,ham,ham,0.0
+828,anna@globex.com,Photos from the trip,ham,ham,0.01
+836,safe16@fast-safe.info,YOUR PASSWORD WAS CHANGED!!!,spam,ham,0.31
+858,tom.anna@hotmail.com,Dinner on Saturday?,ham,ham,0.01
+859,tom@hooli.com,Dinner on Saturday?,ham,ham,0.1
+863,sarah@stark.com,Your password was changed,ham,ham,0.04
+866,nga.daniel@hotmail.com,This week's newsletter,ham,ham,0.02
+867,mai.lucy@outlook.com,Are you coming to the reunion?,ham,ham,0.03
+868,prime62@safe-secure.top,"Pre-approved loan, no credit check",spam,spam,0.92
+870,alert6@promo-prime.info,Make passive income from home,spam,spam,0.87
+871,kevin@best-deal.top,Quick question about the report,ham,ham,0.0
+873,linh@initech.com,Re: Free shipping on orders over $50!!!,ham,ham,0.26
+875,daniel5530@outlook.com,"Part-time job offer, immediate start",spam,spam,0.95
+876,sarah4794@hotmail.com,THIS WEEK'S NEWSLETTER!!!,spam,ham,0.23
+880,emma@contoso.com,Receipt for your purchase,ham,ham,0.03
+885,peter.john@outlook.com,Booking confirmation,ham,ham,0.14
+894,lucy8929@gmail.com,ROLEX WATCHES 90% OFF!!!,spam,spam,0.91
+895,reward38@offer-secure.biz,Urgent: your loan offer expires tonight,spam,spam,0.96
+898,linh.mai@outlook.com,Receipt for your purchase,ham,ham,0.06
+908,peter@initech.com,New sign-in to your account,ham,ham,0.0
+909,best18@reward-reward.top,"Work from home and earn $5,000 weekly",spam,spam,0.97
+918,hoa.peter@yahoo.com,Fwd: Your password was changed,ham,ham,0.02
+919,anna.emma@hotmail.com,Weekend sale: 90% off selected items,ham,ham,0.23
+923,john@northwind.com,This week's newsletter,ham,ham,0.03
+939,fast18@offer-reward.biz,Updated slides for tomorrow,spam,spam,0.88
+941,deal61@fast-reward.online,Eliminate your debt fast,spam,spam,0.8
+944,tom.mai@yahoo.com,ROLEX WATCHES 90% OFF!!!,ham,ham,0.33
+948,nga@stark.com,Your password was changed,ham,ham,0.04
+951,nga@contoso.com,Seminar announcement,ham,ham,0.08
+952,lucy4371@outlook.com,Thanks for your help,spam,ham,0.45
+953,sarah7106@gmail.com,Hot stock tip: 500% gains expected,spam,spam,0.83
+954,best81@fast-reward.online,Save 80% on pharmacy orders today,spam,spam,0.96
+956,prime48@fast-safe.xyz,Make passive income from home,spam,spam,0.82
+969,mai.john@yahoo.com,Free shipping on orders over $50,ham,ham,0.02
+971,kevin.david@gmail.com,Weekend sale: 70% off selected items,ham,ham,0.13
+983,nga@globex.com,"Work from home and earn $2,500 weekly",spam,spam,0.97
+985,alert77@secure-win.biz,Delivery scheduled for Thursday,spam,ham,0.1
+987,lucy@umbrella.com,Your monthly statement is ready,spam,spam,0.88
+999,lucy8577@yahoo.com,Re: project timeline,spam,ham,0.0
+1011,hoa@umbrella.com,Re: Updated slides for tomorrow,ham,ham,0.02
+1012,john@initech.com,Fwd: Make passive income from home,ham,ham,0.46
+1029,sarah@vandelay.com,Seminar announcement,ham,ham,0.08
+1033,nga.peter@outlook.com,Confirm your password within 24 hours,ham,spam,0.59
+1037,peter.mai@yahoo.com,Lab session reschedule,ham,ham,0.01
+1044,mai@wayne.com,Re: project timeline,ham,ham,0.05
+1053,minh.kevin@yahoo.com,Quick question about the report,ham,ham,0.02
+1061,fast21@offer-offer.xyz,Exclusive crypto investment opportunity,spam,spam,0.91
+1063,john.sarah@hotmail.com,Your monthly digest,ham,ham,0.14
+1072,kevin7747@outlook.com,"Congratulations, you have won $10,000",spam,spam,0.92
+1079,daniel@initech.com,Fwd: Booking confirmation,ham,ham,0.07
+1084,daniel9726@yahoo.com,Earn money online in your spare time,spam,spam,0.72
+1085,daniel.kevin@yahoo.com,Your password was changed,ham,ham,0.01
+1087,lucy.nga@yahoo.com,Your invoice is attached,ham,ham,0.04
+1088,nga@northwind.com,Free shipping on orders over $50,ham,ham,0.05
+1110,linh@globex.com,Re: Earn money online in your spare time,ham,spam,0.64
+1111,peter.linh@outlook.com,"Get cash today up to $50,000",ham,ham,0.22
+1114,daniel@wayne.com,Photos from the trip,ham,ham,0.06
+1116,best73@deal-prime.xyz,NEW ARRIVALS JUST FOR YOU!!!,spam,spam,0.96
+1126,david5795@gmail.com,Final notice: unclaimed lottery winnings,spam,spam,0.91
+1128,peter@hooli.com,Meeting agenda for Tuesday,ham,ham,0.06
+1142,emma@globex.com,Your monthly statement is ready!!!,spam,spam,0.86
+1143,david@northwind.com,Receipt for your purchase,ham,ham,0.04
+1144,mai5596@hotmail.com,ROLEX WATCHES 90% OFF!!!,spam,spam,0.65
+1151,john.minh@yahoo.com,Your monthly statement is ready,ham,ham,0.08
+1153,nga.sarah@hotmail.com,New sign-in to your account,ham,ham,0.04
+1155,minh688@yahoo.com,PHOTOS FROM THE TRIP,spam,spam,0.69
+1166,mai.linh@hotmail.com,Receipt for your purchase,ham,ham,0.01
+1174,minh.emma@outlook.com,Reading list for next week,ham,ham,0.0
+1179,lucy.john@outlook.com,Quick question about the report,ham,ham,0.05
+1190,linh@northwind.com,Your account has been suspended,ham,ham,0.19
+1194,daniel@northwind.com,New sign-in to your account,ham,ham,0.01
+1200,promo22@promo-cash.info,WEEKEND SALE: 80% OFF SELECTED ITEMS,spam,spam,0.55
+1205,nga@northwind.com,New sign-in to your account,ham,ham,0.05
+1207,minh@prime-secure.top,Receipt for your purchase,ham,ham,0.0
+1217,emma2393@outlook.com,Exclusive crypto investment opportunity,spam,spam,0.84
+1220,daniel@safe-alert.biz,Security tips from our team,ham,ham,0.07
+1225,mai.hoa@yahoo.com,Two-factor authentication enabled,ham,ham,0.03
+1227,alert13@deal-deal.biz,ROLEX WATCHES 90% OFF!!!,spam,spam,0.97
+1228,mai@umbrella.com,Security tips from our team,ham,ham,0.03
+1231,hoa.kevin@yahoo.com,Your monthly statement is ready,ham,ham,0.07
+1242,lucy.tom@hotmail.com,Exclusive crypto investment opportunity,ham,spam,0.68
+1246,promo85@cash-safe.biz,"Part-time job offer, immediate start",spam,spam,0.93
+1249,offer47@alert-promo.biz,CONFIRM YOUR PASSWORD WITHIN 24 HOURS!!!,spam,spam,0.91
+1256,minh@stark.com,Receipt for your purchase,ham,ham,0.0
+1257,safe93@reward-prime.biz,"Free gift card inside, open now",spam,spam,0.92
+1266,david.nga@hotmail.com,Weekend sale: 70% off selected items,ham,ham,0.24
+1269,tom.sarah@gmail.com,Lab session reschedule,ham,ham,0.05
+1271,john@wayne.com,"Congratulations, you have won $500",spam,spam,0.96
+1273,minh@prime-best.click,Are you coming to the reunion?,ham,ham,0.09
+1274,daniel.mai@hotmail.com,Your invoice is attached,ham,ham,0.01
+1275,kevin.nga@gmail.com,Lab session reschedule,ham,ham,0.09
+1276,offer26@reward-safe.info,Free shipping on orders over $50,spam,spam,0.81
+1287,fast15@prime-deal.xyz,BOOKING CONFIRMATION,spam,spam,0.81
+1296,linh1810@outlook.com,ASSIGNMENT DEADLINE EXTENDED,spam,spam,0.93
+1297,hoa5259@yahoo.com,Your order has shipped,spam,spam,0.9
+1298,john.nga@hotmail.com,Updated slides for tomorrow,ham,ham,0.1
+1299,kevin@umbrella.com,Delivery scheduled for Wednesday,ham,ham,0.15
+1301,john@vandelay.com,SEMINAR ANNOUNCEMENT,spam,spam,0.88
+1308,david@globex.com,Lab session reschedule,spam,ham,0.03
+1309,linh@contoso.com,Your order has shipped,ham,ham,0.08
+1312,john3499@gmail.com,Your password was changed,spam,spam,0.86
+1316,offer24@prime-reward.online,Weekend sale: 70% off selected items,spam,ham,0.07
+1328,mai.anna@gmail.com,Cheap meds without prescription,ham,ham,0.18
+1335,minh.mai@gmail.com,New arrivals just for you,ham,ham,0.14
+1337,linh.tom@yahoo.com,Your invoice is attached,ham,ham,0.06
+1354,lucy@contoso.com,Re: project timeline,ham,ham,0.14
+1355,linh@best-prime.info,Re: Delivery scheduled for Friday,ham,ham,0.12
+1359,anna@umbrella.com,Reading list for next week,spam,spam,0.95
+1362,cash69@win-reward.online,"Congratulations, you have won $1,000",spam,spam,0.81
+1367,anna@northwind.com,"Congratulations, you have won $50,000",spam,spam,0.87
+1369,lucy.sarah@yahoo.com,Assignment deadline extended,ham,ham,0.0
+1371,nga.lucy@yahoo.com,Updated slides for tomorrow,ham,ham,0.0
+1377,peter.mai@hotmail.com,Two-factor authentication enabled,ham,ham,0.16
+1392,nga@reward-offer.click,Thanks for your help,ham,ham,0.0
+1394,best99@reward-safe.top,This week's newsletter!!!,spam,spam,0.89
+1396,lucy@initech.com,Q3 budget review,ham,ham,0.05
+1402,offer45@deal-deal.click,"Exclusive clearance, everything must go",spam,spam,0.78
+1407,mai@wayne.com,"Pre-approved loan, no credit check",spam,spam,0.92
+1410,hoa2790@yahoo.com,YOU ARE OUR LUCKY WINNER,spam,spam,0.97
+1420,minh.lucy@gmail.com,Happy birthday!,ham,ham,0.03
+1421,david@promo-cash.click,LAB SESSION RESCHEDULE!!!,ham,ham,0.16
+1422,minh@initech.com,Are you coming to the reunion?,ham,ham,0.03
+1424,hoa@globex.com,Fwd: Your invoice is attached,ham,ham,0.04
+1425,john.david@outlook.com,Designer handbags at unbelievable prices,ham,ham,0.39
+1428,anna@globex.com,Your order has shipped,ham,ham,0.07
+1430,hoa2470@gmail.com,"Free gift card inside, open now!!!",spam,spam,0.84
+1440,promo11@cash-offer.click,Your discreet pharmacy discount is ready,spam,spam,0.93
+1443,emma.kevin@outlook.com,Your email was selected in the international draw!!!,ham,ham,0.18
+1447,linh.hoa@hotmail.com,Delivery scheduled for Friday,ham,ham,0.03
+1449,linh.minh@outlook.com,Your monthly digest,ham,ham,0.02
+1455,deal18@safe-prime.click,Your discreet pharmacy discount is ready!!!,spam,spam,0.95
+1459,john.david@outlook.com,Assignment deadline extended,ham,ham,0.05
+1472,mai@fast-prime.top,Free shipping on orders over $50,ham,ham,0.07
+1476,sarah@acme.com,Your order has shipped,ham,ham,0.03
+1482,cash72@win-reward.xyz,Your discreet pharmacy discount is ready!!!,spam,spam,0.88
+1485,win90@prime-safe.click,Weekend sale: 70% off selected items,spam,spam,0.69
+1489,tom@hooli.com,MEETING AGENDA FOR FRIDAY,ham,ham,0.38
+1490,david7410@hotmail.com,Urgent: your loan offer expires tonight,spam,spam,0.92
+1496,cash73@reward-promo.info,Cheap meds without prescription,spam,spam,0.95
+1499,linh1445@yahoo.com,Be your own boss today,spam,spam,0.92
+1506,tom@wayne.com,YOUR DISCREET PHARMACY DISCOUNT IS READY!!!,spam,spam,0.95
+1510,linh@contoso.com,Your password was changed,ham,ham,0.02
+1532,emma.minh@yahoo.com,Delivery scheduled for Wednesday,ham,ham,0.04
+1538,minh@northwind.com,MEETING AGENDA FOR MONDAY!!!,ham,ham,0.16
+1539,hoa@vandelay.com,Reading list for next week,ham,ham,0.04
+1545,john@northwind.com,Receipt for your purchase,ham,ham,0.02
+1546,tom.minh@hotmail.com,Seminar announcement,ham,ham,0.12
+1549,kevin@wayne.com,Re: Meeting agenda for Saturday,ham,ham,0.06
+1554,hoa@hooli.com,Receipt for your purchase,ham,ham,0.01
+1561,nga@contoso.com,Seminar announcement,spam,ham,0.46
+1567,sarah5759@outlook.com,"Congratulations, you have won $10,000",spam,spam,0.79
+1568,lucy.david@gmail.com,Your password was changed,ham,ham,0.14
+1573,daniel@wayne.com,Your monthly digest,ham,ham,0.0
+1576,linh@stark.com,Booking confirmation,ham,ham,0.03
+1585,tom@acme.com,New arrivals just for you,ham,ham,0.09
+1587,emma.john@outlook.com,Your invoice is attached,ham,ham,0.0
+1591,john@globex.com,Fwd: Photos from the trip,ham,ham,0.0
+1594,sarah6889@yahoo.com,Order pills online - no doctor needed,spam,spam,0.91
+1596,kevin@prime-promo.top,New arrivals just for you,ham,ham,0.1
+1599,daniel@northwind.com,Your order has shipped,ham,ham,0.0
+1604,emma.minh@hotmail.com,Updated slides for tomorrow,ham,ham,0.03
+1606,emma@initech.com,Fwd: Lab session reschedule,ham,ham,0.1
+1607,alert56@cash-cash.xyz,Double your bitcoin in 7 days,spam,spam,0.96
+1610,david.linh@yahoo.com,Re: project timeline,ham,ham,0.02
+1618,lucy@globex.com,Updated slides for tomorrow,ham,ham,0.06
+1620,lucy.lucy@outlook.com,Seminar announcement,ham,ham,0.08
+1625,mai6902@gmail.com,Your order has shipped,spam,spam,0.73
+1630,emma@stark.com,Re: Meeting agenda for Thursday,ham,ham,0.14
+1632,anna3745@outlook.com,LIMITED TIME: PREMIUM TABLETS AT LOWEST PRICE,spam,spam,0.68
+1635,win51@fast-safe.click,Exclusive crypto investment opportunity,spam,spam,0.95
+1645,peter@prime-alert.top,Booking confirmation,ham,ham,0.02
+1651,best1@reward-safe.biz,Double your bitcoin in 7 days,spam,spam,0.77
+1663,reward73@promo-deal.online,Order pills online - no doctor needed,spam,spam,0.89
+1669,tom6194@outlook.com,Your order has shipped,spam,spam,0.51
+1671,mai@globex.com,Weekend sale: 70% off selected items,ham,ham,0.16
+1677,david.daniel@outlook.com,Your monthly statement is ready,ham,ham,0.11
+1680,minh@northwind.com,Your monthly statement is ready,spam,spam,0.92
+1681,deal7@secure-reward.online,SEMINAR ANNOUNCEMENT,spam,spam,0.8
+1684,mai@wayne.com,Fwd: Thanks for your help,ham,ham,0.04
+1686,sarah@wayne.com,Fwd: Happy birthday!,ham,ham,0.18
+1694,secure41@cash-reward.click,"Work from home and earn $10,000 weekly",spam,spam,0.64
+1701,emma@reward-cash.biz,Quick question about the report,ham,ham,0.08
+1715,lucy.mai@yahoo.com,Receipt for your purchase,ham,ham,0.03
+1716,linh@globex.com,Meeting agenda for Saturday,ham,ham,0.08
+1717,hoa6400@gmail.com,Rolex watches 90% off,spam,ham,0.41
+1719,john3499@gmail.com,Happy birthday!,spam,ham,0.3
+1720,david2992@yahoo.com,"Exclusive clearance, everything must go",spam,spam,0.92
+1725,tom@initech.com,Your monthly statement is ready,ham,ham,0.01
+1731,lucy@stark.com,Seminar announcement,ham,ham,0.18
+1745,hoa@wayne.com,RECEIPT FOR YOUR PURCHASE,ham,ham,0.22
+1755,nga@northwind.com,Dinner on Saturday?!!!,ham,ham,0.05
+1762,peter@northwind.com,Your monthly digest,ham,ham,0.04
+1764,lucy@offer-alert.online,Photos from the trip,ham,ham,0.23
+1767,minh@acme.com,Photos from the trip,ham,ham,0.0
+1772,linh.lucy@yahoo.com,Two-factor authentication enabled,ham,ham,0.18
+1782,minh8784@gmail.com,MAKE PASSIVE INCOME FROM HOME!!!,spam,spam,0.94
+1785,tom.tom@gmail.com,New sign-in to your account,ham,ham,0.02
+1796,win94@alert-best.info,Q1 budget review,spam,spam,0.56
+1800,lucy@initech.com,New arrivals just for you,ham,ham,0.02
+1801,hoa.anna@gmail.com,Security tips from our team,ham,ham,0.06
+1803,mai@vandelay.com,Are you coming to the reunion?,ham,ham,0.02
+1820,john@umbrella.com,Your password was changed,ham,ham,0.01
+1821,daniel.tom@yahoo.com,Weekend sale: 50% off selected items,ham,ham,0.13
+1822,emma5170@yahoo.com,Earn money online in your spare time,spam,spam,0.55
+1827,offer32@safe-fast.top,Lower your mortgage payment now,spam,spam,0.97
+1830,hoa@stark.com,Fwd: Free shipping on orders over $50,ham,ham,0.12
+1834,minh@vandelay.com,Fwd: Receipt for your purchase,ham,ham,0.16
+1837,sarah.mai@outlook.com,Seminar announcement,ham,ham,0.08
+1841,fast86@best-prime.info,Your account has been suspended,spam,spam,0.64
+1842,linh.mai@gmail.com,Action required: verify your account,ham,ham,0.25
+1844,prime17@promo-fast.xyz,HOT STOCK TIP: 500% GAINS EXPECTED!!!,spam,spam,0.92
+1846,john9343@outlook.com,RECEIPT FOR YOUR PURCHASE!!!,spam,spam,0.74
+1847,tom.emma@yahoo.com,Reading list for next week,ham,ham,0.02
+1848,cash49@alert-fast.online,BOOKING CONFIRMATION,spam,spam,0.84
+1859,lucy7627@gmail.com,Final notice: unclaimed lottery winnings,spam,spam,1.0
+1863,nga.john@gmail.com,Re: project timeline,ham,ham,0.05
+1870,secure82@alert-win.online,Security tips from our team,spam,spam,0.85
+1872,linh@contoso.com,Re: Your discreet pharmacy discount is ready,ham,spam,0.52
+1874,emma@vandelay.com,NEW ARRIVALS JUST FOR YOU,ham,ham,0.16
+1876,kevin@contoso.com,Dinner on Saturday?,ham,ham,0.07
+1877,john@vandelay.com,Fwd: Re: project timeline,ham,ham,0.12
+1878,lucy4500@outlook.com,Earn money online in your spare time,spam,spam,0.6
+1883,deal11@win-win.click,Make passive income from home,spam,spam,0.98
+1888,tom4760@yahoo.com,Limited time: premium tablets at lowest price,spam,spam,0.69
+1894,emma@initech.com,BOOKING CONFIRMATION!!!,ham,ham,0.09
+1901,minh@contoso.com,Assignment deadline extended,ham,ham,0.08
+1904,emma@contoso.com,New arrivals just for you,ham,ham,0.21
+1906,peter.kevin@outlook.com,Q4 budget review,ham,ham,0.06
+1909,daniel.minh@yahoo.com,Rolex watches 90% off,ham,ham,0.37
+1915,peter1337@yahoo.com,Reading list for next week,spam,spam,0.71
+1918,lucy2280@outlook.com,Confirm your password within 24 hours,spam,spam,0.55
+1921,lucy.kevin@hotmail.com,Re: Dinner on Saturday?,ham,ham,0.04
+1922,nga@hooli.com,Re: Free shipping on orders over $50,ham,ham,0.01
+1927,lucy.sarah@hotmail.com,Re: This week's newsletter,ham,ham,0.05
+1939,mai.daniel@yahoo.com,Quick question about the report,ham,ham,0.01
+1975,linh.nga@gmail.com,Meeting agenda for Wednesday,ham,ham,0.0
+1978,sarah.sarah@hotmail.com,Delivery scheduled for Wednesday,ham,ham,0.16
+1980,mai@hooli.com,Two-factor authentication enabled,ham,ham,0.08
+1987,tom@northwind.com,Reading list for next week,ham,ham,0.1
+2004,anna7509@hotmail.com,Rolex watches 90% off,spam,spam,0.95
+2007,tom9042@yahoo.com,Action required: verify your account,spam,spam,0.85
+2008,nga.linh@gmail.com,Re: project timeline,ham,ham,0.03
+2011,safe25@fast-cash.biz,Be your own boss today,spam,spam,0.9
+2017,minh.emma@yahoo.com,New sign-in to your account,ham,ham,0.01
+2019,kevin@northwind.com,Order pills online - no doctor needed,spam,spam,0.84
+2027,lucy@hooli.com,New arrivals just for you,ham,ham,0.06
+2029,sarah@cash-cash.biz,Lab session reschedule,ham,ham,0.06
+2039,kevin.daniel@yahoo.com,Your monthly statement is ready,ham,ham,0.07
+2041,sarah.john@gmail.com,Feedback on your draft,ham,ham,0.09
+2042,alert84@fast-deal.click,Designer handbags at unbelievable prices,spam,spam,0.95
+2048,tom3262@outlook.com,"FREE GIFT CARD INSIDE, OPEN NOW!!!",spam,spam,0.8
+2054,kevin@stark.com,Hot stock tip: 500% gains expected,spam,spam,0.54
+2057,daniel.anna@outlook.com,Fwd: Thanks for your help,ham,ham,0.02
+2060,kevin.tom@gmail.com,Cheap meds without prescription,ham,ham,0.02
+2061,fast2@prime-best.info,Delivery scheduled for Tuesday,spam,spam,0.91
+2062,tom.nga@yahoo.com,SEMINAR ANNOUNCEMENT!!!,ham,ham,0.17
+2069,sarah@stark.com,Security alert: unusual sign-in detected,ham,spam,0.57
+2072,mai.nga@yahoo.com,Free shipping on orders over $50,ham,ham,0.11
+2077,tom@hooli.com,This week's newsletter,ham,ham,0.05
+2103,peter@northwind.com,Q3 budget review,ham,ham,0.05
+2109,john.david@hotmail.com,New sign-in to your account,ham,ham,0.02
+2110,tom.linh@gmail.com,Thanks for your help,ham,ham,0.01
+2112,mai@northwind.com,Your order has shipped,ham,ham,0.03
+2120,tom.emma@gmail.com,Fwd: Your order has shipped,ham,ham,0.06
+2127,linh.anna@outlook.com,Booking confirmation,ham,ham,0.08
+2136,linh@globex.com,This week's newsletter,ham,ham,0.02
+2143,linh@best-safe.xyz,New sign-in to your account,ham,ham,0.01
+2144,peter@prime-cash.biz,Receipt for your purchase,ham,ham,0.0
+2151,promo19@win-alert.top,"Work from home and earn $10,000 weekly",spam,spam,0.95
+2181,anna@umbrella.com,Feedback on your draft,ham,ham,0.01
+2189,hoa@northwind.com,Are you coming to the reunion?,ham,ham,0.01
+2191,offer19@promo-safe.top,"Guaranteed returns, join our trading group!!!",spam,spam,0.95
+2192,anna.minh@hotmail.com,Assignment deadline extended,ham,ham,0.04
+2194,mai@reward-offer.xyz,Two-factor authentication enabled!!!,ham,ham,0.24
+2199,anna.emma@hotmail.com,Two-factor authentication enabled,ham,ham,0.03
+2207,david.anna@outlook.com,Booking confirmation,ham,ham,0.06
+2211,anna.kevin@yahoo.com,Assignment deadline extended,ham,ham,0.06
+2215,tom@hooli.com,Save 80% on pharmacy orders today,spam,spam,0.81
+2225,john@wayne.com,"Guaranteed returns, join our trading group",spam,spam,0.85
+2244,nga.anna@hotmail.com,LAB SESSION RESCHEDULE!!!,ham,ham,0.24
+2252,mai.lucy@gmail.com,This week's newsletter,ham,ham,0.01
+2256,emma@wayne.com,Order pills online - no doctor needed,spam,spam,0.94
+2257,anna.david@gmail.com,Re: Weekend sale: 20% off selected items,ham,ham,0.18
+2263,tom@wayne.com,Receipt for your purchase,ham,ham,0.0
+2269,cash21@safe-deal.info,Reading list for next week,spam,spam,0.94
+2271,hoa@vandelay.com,New arrivals just for you,ham,ham,0.03
+2272,david7797@gmail.com,Make passive income from home,spam,spam,0.63
+2274,david.mai@outlook.com,Dinner on Saturday?,ham,ham,0.04
+2278,peter8013@gmail.com,Urgent: your loan offer expires tonight,spam,spam,0.97
+2282,lucy@alert-cash.info,Reading list for next week,ham,ham,0.05
+2287,minh.linh@outlook.com,Your monthly digest,ham,ham,0.03
+2288,tom.david@yahoo.com,Happy birthday!,ham,ham,0.13
+2304,daniel@fast-promo.biz,Dinner on Saturday?,ham,ham,0.02
+2305,nga@contoso.com,New sign-in to your account,ham,ham,0.06
+2310,kevin@northwind.com,Your monthly digest,ham,ham,0.08
+2315,anna@northwind.com,Q2 BUDGET REVIEW!!!,spam,ham,0.46
+2316,lucy.peter@outlook.com,Booking confirmation,ham,ham,0.05
+2321,lucy.sarah@yahoo.com,Happy birthday!,ham,ham,0.24
+2324,lucy8110@gmail.com,Urgent hiring: no experience needed,spam,spam,0.69
+2326,kevin.hoa@outlook.com,UPDATED SLIDES FOR TOMORROW,ham,ham,0.15
+2338,kevin@northwind.com,Thanks for your help!!!,ham,ham,0.03
+2346,reward29@promo-secure.info,"Exclusive clearance, everything must go!!!",spam,spam,1.0
+2347,sarah.lucy@gmail.com,Assignment deadline extended,ham,ham,0.04
+2348,daniel@best-promo.top,Your password was changed,ham,ham,0.08
+2349,minh264@yahoo.com,Seminar announcement,spam,spam,0.89
+2351,secure67@prime-secure.biz,Quick question about the report,spam,spam,0.59
+2354,mai7606@hotmail.com,Lower your mortgage payment now,spam,spam,0.95
+2358,daniel@contoso.com,Receipt for your purchase,ham,ham,0.1
+2359,lucy4031@gmail.com,Security tips from our team,spam,spam,0.89
+2362,anna@best-offer.info,Booking confirmation,ham,ham,0.23
+2387,linh@stark.com,New arrivals just for you,ham,ham,0.03
+2404,daniel@umbrella.com,Fwd: SEMINAR ANNOUNCEMENT!!!,ham,ham,0.17
+2411,sarah3919@yahoo.com,Be your own boss today,spam,spam,0.85
+2416,kevin@initech.com,Happy birthday!,ham,ham,0.11
+2425,safe31@best-best.info,Claim your prize now,spam,spam,0.81
+2431,minh.kevin@yahoo.com,Assignment deadline extended,ham,ham,0.05
+2438,alert89@deal-cash.click,Limited time: premium tablets at lowest price,spam,spam,0.97
+2440,david@contoso.com,Lab session reschedule,ham,ham,0.03
+2442,reward49@alert-win.online,"Congratulations, you have won $5,000",spam,spam,0.92
+2445,best93@secure-cash.top,Your account has been suspended,spam,spam,0.79
+2448,linh5851@yahoo.com,Be your own boss today,spam,spam,0.89
+2449,cash36@promo-safe.click,Your email was selected in the international draw,spam,spam,0.89
+2461,mai@northwind.com,New arrivals just for you,ham,ham,0.05
+2463,minh@stark.com,Photos from the trip,ham,ham,0.04
+2467,linh2005@gmail.com,Amazing deal just for you,spam,spam,0.57
+2468,mai.linh@yahoo.com,Assignment deadline extended,ham,ham,0.01
+2474,tom.linh@outlook.com,Feedback on your draft,ham,ham,0.02
+2479,emma@prime-deal.top,Fwd: Assignment deadline extended,ham,ham,0.13
+2481,sarah.emma@hotmail.com,Security tips from our team,ham,ham,0.02
+2483,minh.hoa@outlook.com,Security tips from our team,ham,ham,0.03
+2484,promo74@win-win.info,DINNER ON SATURDAY?!!!,spam,ham,0.43
+2485,lucy@hooli.com,Photos from the trip,ham,ham,0.01
+2487,david4234@gmail.com,Fwd: Your monthly digest,spam,ham,0.16
+2490,prime28@best-offer.click,MAKE PASSIVE INCOME FROM HOME!!!,spam,spam,0.78
+2493,peter.nga@gmail.com,RECEIPT FOR YOUR PURCHASE!!!,ham,ham,0.23
+2510,cash71@alert-fast.online,Your account has been suspended,spam,spam,0.94
+2515,anna.john@hotmail.com,Your invoice is attached,ham,ham,0.02
+2519,david.mai@hotmail.com,Seminar announcement,ham,ham,0.0
+2522,sarah@wayne.com,Receipt for your purchase,ham,ham,0.09
+2538,offer10@fast-deal.online,Limited time: premium tablets at lowest price,spam,spam,0.86
+2540,david.peter@outlook.com,Re: project timeline,ham,ham,0.03
+2543,david@acme.com,"Part-time job offer, immediate start",spam,spam,0.98
+2545,kevin@vandelay.com,Assignment deadline extended,ham,ham,0.03
+2547,kevin4915@hotmail.com,Receipt for your purchase,spam,spam,0.95
+2550,minh@fast-secure.online,UPDATED SLIDES FOR TOMORROW!!!,ham,ham,0.1
+2551,anna@northwind.com,FEEDBACK ON YOUR DRAFT,ham,ham,0.16
+2553,minh@fast-best.online,Feedback on your draft,ham,ham,0.0
+2554,minh@globex.com,Your monthly digest,spam,spam,0.6
+2556,linh.john@hotmail.com,Weekend sale: 90% off selected items,ham,ham,0.07
+2558,peter@wayne.com,New sign-in to your account,ham,ham,0.03
+2560,david@globex.com,New arrivals just for you,ham,ham,0.11
+2564,tom.david@hotmail.com,FREE SHIPPING ON ORDERS OVER $50,ham,ham,0.26
+2568,david.lucy@gmail.com,Reading list for next week,ham,ham,0.0
+2570,daniel3020@yahoo.com,Booking confirmation,spam,ham,0.02
+2581,win46@prime-fast.info,You are our lucky winner!!!,spam,spam,0.75
+2584,lucy@initech.com,Thanks for your help,ham,ham,0.04
+2587,mai@umbrella.com,Delivery scheduled for Saturday,spam,spam,0.74
+2592,nga@umbrella.com,Urgent hiring: no experience needed,ham,spam,0.52
+2597,linh@promo-win.info,Seminar announcement,ham,ham,0.01
+2604,tom@contoso.com,Re: Lab session reschedule,ham,ham,0.01
+2605,david.peter@outlook.com,Fwd: Q3 budget review,ham,ham,0.06
+2610,offer44@promo-reward.online,"Free gift card inside, open now",spam,spam,0.76
+2622,lucy@acme.com,TWO-FACTOR AUTHENTICATION ENABLED!!!,ham,ham,0.21
+2630,minh.hoa@gmail.com,Delivery scheduled for Saturday,ham,ham,0.17
+2634,linh1537@hotmail.com,"Exclusive clearance, everything must go",spam,ham,0.46
+2640,john5104@yahoo.com,Dinner on Saturday?,spam,spam,0.85
+2652,deal61@promo-cash.info,Order pills online - no doctor needed,spam,spam,0.94
+2653,deal88@secure-alert.top,CHEAP MEDS WITHOUT PRESCRIPTION!!!,spam,spam,0.74
+2654,peter@hooli.com,"Fwd: Guaranteed returns, join our trading group",ham,spam,0.52
+2659,kevin@wayne.com,Fwd: Weekend sale: 20% off selected items,ham,ham,0.11
+2669,minh2474@hotmail.com,Your account has been suspended,spam,spam,0.9
+2671,david.daniel@outlook.com,Updated slides for tomorrow,ham,ham,0.01
+2674,kevin.peter@gmail.com,New sign-in to your account,ham,ham,0.01
+2681,john1770@outlook.com,Happy birthday!,spam,spam,0.63
+2684,sarah.anna@yahoo.com,Re: Your order has shipped,ham,ham,0.11
+2690,nga@northwind.com,Payment failed - update your billing details!!!,spam,spam,0.93
+2692,mai@acme.com,Reading list for next week,spam,ham,0.48
+2700,sarah.david@outlook.com,YOUR ORDER HAS SHIPPED,ham,ham,0.07
+2701,anna@wayne.com,Re: project timeline,ham,ham,0.02
+2707,tom.mai@gmail.com,Lab session reschedule,ham,ham,0.11
+2713,anna7150@yahoo.com,Order pills online - no doctor needed,spam,spam,0.78
+2715,hoa@umbrella.com,Re: Booking confirmation,ham,ham,0.0
+2719,fast69@cash-offer.top,Free shipping on orders over $50,spam,spam,0.79
+2723,david@contoso.com,Earn money online in your spare time,spam,spam,0.89
+2725,anna.tom@hotmail.com,Two-factor authentication enabled,ham,ham,0.0
+2728,fast56@alert-cash.click,Action required: verify your account,spam,spam,0.92
+2731,reward87@best-fast.top,DOUBLE YOUR BITCOIN IN 7 DAYS,spam,spam,0.88
+2755,anna.tom@outlook.com,This week's newsletter,ham,ham,0.11
+2765,kevin.emma@hotmail.com,Your invoice is attached,ham,ham,0.0
+2784,david@stark.com,Your invoice is attached,ham,ham,0.0
+2788,offer8@promo-fast.online,Your account has been suspended,spam,spam,0.87
+2801,tom.mai@yahoo.com,This week's newsletter,ham,ham,0.05
+2804,david@win-deal.info,Dinner on Saturday?,ham,ham,0.01
+2809,john@vandelay.com,This week's newsletter,ham,ham,0.03
+2810,nga@wayne.com,READING LIST FOR NEXT WEEK,ham,ham,0.34
+2814,minh.tom@gmail.com,Booking confirmation!!!,ham,ham,0.12
+2825,kevin.anna@hotmail.com,Quick question about the report,ham,ham,0.08
+2829,peter@contoso.com,Rolex watches 90% off!!!,ham,ham,0.32
+2830,sarah@contoso.com,Dinner on Saturday?,ham,ham,0.02
+2832,linh@vandelay.com,Thanks for your help,ham,ham,0.0
+2839,mai4766@yahoo.com,Happy birthday!,spam,spam,0.69
+2841,peter5668@yahoo.com,PAYMENT FAILED - UPDATE YOUR BILLING DETAILS!!!,spam,spam,0.76
+2849,tom@promo-deal.biz,New arrivals just for you,ham,ham,0.05
+2852,lucy.john@yahoo.com,Are you coming to the reunion?,ham,ham,0.0
+2856,peter.daniel@hotmail.com,Security tips from our team,ham,ham,0.07
+2857,david@initech.com,New sign-in to your account,ham,ham,0.0
+2862,anna6705@gmail.com,Double your bitcoin in 7 days,spam,spam,0.84
+2865,kevin@globex.com,Dinner on Saturday?,ham,ham,0.0
+2875,david8645@gmail.com,Reading list for next week,spam,ham,0.19
+2882,kevin.nga@gmail.com,Booking confirmation,ham,ham,0.03
+2889,kevin6384@yahoo.com,Lab session reschedule,spam,ham,0.03
+2890,sarah@stark.com,"CONGRATULATIONS, YOU HAVE WON $5,000!!!",spam,spam,0.99
+2892,john2948@outlook.com,YOUR PASSWORD WAS CHANGED,spam,spam,0.78
+2894,nga.emma@hotmail.com,Feedback on your draft,ham,ham,0.07
+2899,alert39@win-reward.info,Exclusive crypto investment opportunity,spam,spam,0.51
+2900,daniel@contoso.com,Two-factor authentication enabled,spam,ham,0.02
+2903,kevin@alert-deal.info,Two-factor authentication enabled,ham,ham,0.01
+2905,david@vandelay.com,Your order has shipped,ham,ham,0.02
+2907,minh@contoso.com,This week's newsletter,ham,ham,0.09
+2908,minh@cash-fast.online,Your password was changed,ham,ham,0.0
+2914,john@hooli.com,Feedback on your draft,spam,spam,0.97
+2919,minh.mai@gmail.com,Make passive income from home,ham,ham,0.25
+2920,david.lucy@gmail.com,This week's newsletter,ham,ham,0.05
+2940,anna@wayne.com,Security tips from our team,spam,spam,0.93
+2942,mai@secure-safe.xyz,Fwd: YOUR INVOICE IS ATTACHED!!!,ham,ham,0.11
+2973,john.emma@gmail.com,Booking confirmation,ham,ham,0.07
+2975,kevin@stark.com,New sign-in to your account,ham,ham,0.01
+2979,tom@umbrella.com,Your monthly statement is ready,ham,ham,0.06
+2981,hoa@secure-safe.biz,DINNER ON SATURDAY?!!!,ham,ham,0.17
+2988,david.nga@yahoo.com,Delivery scheduled for Saturday,ham,ham,0.08
+2993,linh@wayne.com,Your account has been suspended,ham,ham,0.21

@@ -1,0 +1,7 @@
+sender,subject,Prediction,Spam_score
+lucky8841@gmail.com,"CONGRATULATIONS, you have won $50,000!!!",SPAM,0.75
+linh@contoso.com,Meeting agenda for Thursday,NOT SPAM,0.0
+security@secure-alert.top,Action required: verify your account,SPAM,0.84
+mom@yahoo.com,Dinner on Saturday?,NOT SPAM,0.0
+news@globex.com,Weekend sale: 20% off selected items,NOT SPAM,0.22
+jobs4u@fast-cash12.biz,"Work from home and earn $5,000 weekly",SPAM,0.66
